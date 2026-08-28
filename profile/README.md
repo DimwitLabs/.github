@@ -1,7 +1,7 @@
 # Dimwit
 > The name comes from the knuckleheadedness of believing one person can be an entire software lab by themselves.
 
-[manifesto](https://dimwit.me/manifesto.html) | [dimwit.me](https://dimwit.me/) | [chief [at] dimwit [dot] me](mailto:chief@dimwit.me)
+[pledge](https://dimwit.me/pledge.html) | [manifesto](https://dimwit.me/manifesto.html) | [dimwit.me](https://dimwit.me/) | [chief [at] dimwit [dot] me](mailto:chief@dimwit.me)
 
 ----
 
